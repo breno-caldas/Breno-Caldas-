@@ -7,7 +7,7 @@
       <p><strong>Desenvolvedor Full-Stack & Soluções B2B</strong> • HTML • CSS • JavaScript • Python • Node.js</p>
     </td>
     <td width="30%" align="center">
-   <img src="https://github.com/user-attachments/assets/dd50d238-20e2-4a64-8ab5-9c5dfb287afb" alt="slogan" width="510" />
+   <img src="https://github.com/user-attachments/assets/a03ac783-3414-48e8-99eb-bc15b28f142a" alt="slogan" width="760" />
     </td>
   </tr>
 </table>
