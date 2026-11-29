@@ -38,19 +38,19 @@ Atualmente focado em projetos web, sistemas de gestão e automações para negó
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4><a href="LINK_DO_PROJETO_1">Dream manager</a></h4>
+      <h4><a href="LINK_DO_PROJETO_1">Dream Manager</a></h4>
       <p>App focado no auxilio do fluxo de operação, melhorando o desepenho da equipe com integração de IA .</p>
       <code>Python</code> <code>Front-end</code> <code>SQL</code>
     </td>
     <td width="50%" valign="top">
-      <h4><a href="LINK_DO_PROJETO_2">restaurant websites</a></h4>
+      <h4><a href="LINK_DO_PROJETO_2">Restaurant Websites</a></h4>
       <p>Websites desenvolidos com integração de IA ajudando na coleta e proporcionando automação da operação.</p>
       <code>JavaScript+(Python)</code> <code>HTML</code> <code>CSS</code>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4><a href="LINK_DO_PROJETO_3">barbershop & salon workflow</a></h4>
+      <h4><a href="LINK_DO_PROJETO_3">Barbershop & salon workflow</a></h4>
       <p>Gestor criado para controle de fluxo e comtempo de espera com integração de IA.</p>
       <code>Node.js</code> <code>API</code> <code>Automação</code>
     </td>
