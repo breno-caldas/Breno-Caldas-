@@ -7,7 +7,7 @@
       <p><strong>Desenvolvedor Full-Stack & Soluções B2B</strong> • HTML • CSS • JavaScript • Python • Node.js</p>
     </td>
     <td width="30%" align="center">
-      <img src="URL_DA_SUA_ILUSTRACAO_OU_LOGO.png" alt="Ilustração" width="110" />
+      <img src="https://drive.google.com/file/d/1GA0Ddqsj9Xyo6leAiGkVblFFLhGwBgH5/view?usp=drivesdk" alt="Ilustração" width="110" />
     </td>
   </tr>
 </table>
