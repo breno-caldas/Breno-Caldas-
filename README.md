@@ -6,7 +6,7 @@
       <h1>Breno Caldas</h1>
       <p><strong>Desenvolvedor Full-Stack & Soluções B2B</strong> • HTML • CSS • JavaScript • Python • Node.js</p>
     </td>
-    <td width="45%" align="middle">
+    <td width="45%" align="center">
    <img src="https://github.com/user-attachments/assets/a03ac783-3414-48e8-99eb-bc15b28f142a" alt="slogan" width="850" />
     </td>
   </tr>
