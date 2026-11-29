@@ -2,7 +2,7 @@
 
 <table width="100%">
   <tr>
-    <td width="450%">
+    <td width="45%">
       <h1>Breno Caldas</h1>
       <p><strong>Desenvolvedor Full-Stack & Soluções B2B</strong> • HTML • CSS • JavaScript • Python • Node.js</p>
     </td>
