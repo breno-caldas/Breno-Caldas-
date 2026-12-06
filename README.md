@@ -39,7 +39,7 @@ Atualmente focado em projetos web, sistemas de gestão e automações para negó
   <tr>
     <td width="50%" valign="top">
       <h4><a href="LINK_DO_PROJETO_1">Dream Manager</a></h4>
-      <p>App focado no auxílio do fluxo de operação, melhorando o desempenho da equipe com integração de IA .</p>
+      <p>App focado no auxílio do fluxo de operação, melhorando o desempenho da equipe com agente de IA com Open Finance.</p>
       <code>Python</code> <code>Front-end</code> <code>SQL</code>
     </td>
     <td width="50%" valign="top">
@@ -51,12 +51,12 @@ Atualmente focado em projetos web, sistemas de gestão e automações para negó
   <tr>
     <td width="50%" valign="top">
       <h4><a href="LINK_DO_PROJETO_3">Barbershop & salon workflow</a></h4>
-      <p>Gestor criado para controle de fluxo e com tempo de espera com integração de IA.</p>
+      <p>Gestor criado para controle de fluxo e com tempo de espera com atendimento feito por IA.</p>
       <code>Node.js</code> <code>API</code> <code>Automação</code>
     </td>
     <td width="50%" valign="top">
       <h4><a href="LINK_DO_PROJETO_4">Stockflow Pro</a></h4>
-      <p>App criado para controle de estoque e mapeamento logístico de ponta a ponta com IA.</p>
+      <p>App criado para controle de estoque e mapeamento logístico de ponta a ponta com localização e dados entregue por IA.</p>
       <code>Full-Stack(Python)</code> <code>Node.js</code> <code>SQL</code>
     </td>
   </tr>
