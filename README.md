@@ -56,7 +56,7 @@ Atualmente focado em projetos web, sistemas de gestão e automações para negó
     </td>
     <td width="50%" valign="top">
       <h4><a href="LINK_DO_PROJETO_4">Stockflow Pro</a></h4>
-      <p>App criado para controle de estoque e mapeamento logístico de ponta a ponta com localização e dados entregue por IA.</p>
+      <p>App criado para controle de estoque e mapeamento logístico de ponta a ponta com localização e dados entregues por IA.</p>
       <code>Full-Stack(Python)</code> <code>Node.js</code> <code>SQL</code>
     </td>
   </tr>
